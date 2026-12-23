@@ -10,4 +10,4 @@ services:
       ND_LOGLEVEL: info
     volumes:
       - "/srv/navidrome/data:/data"
-      - "/media/mp3/music:/music:ro"
+      - "/media/mp3:/music:ro"
